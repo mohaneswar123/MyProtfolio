@@ -1,0 +1,154 @@
+/* ================================
+   AURORA GLASS SIDEBAR (Red Theme)
+   ================================ */
+
+.aurora-sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  background: #000000;
+  border-right: 1px solid rgba(255, 222, 222, 0.2);
+  box-shadow: inset -12px 0 18px -12px rgba(255, 11, 85, 0.25);
+
+  display: flex;
+  flex-direction: column;
+  padding: 3rem 2.8rem 2rem;
+}
+
+/* Accent glow bar */
+.aurora-accent-bar {
+  position: absolute;
+  left: 0;
+  top: 12%;
+  bottom: 12%;
+  width: 4px;
+  background: linear-gradient(180deg, #CF0F47, #FF0B55, #CF0F47);
+  border-radius: 8px;
+  filter: blur(2px);
+  box-shadow: 0 0 18px #FF0B55aa;
+}
+
+/* TOP SECTION — FIXED */
+.aurora-top {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Profile photo */
+.profile-photo-wrapper { display: flex; align-items: flex-start; }
+.profile-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #CF0F47;
+  box-shadow: 0 0 12px rgba(255, 11, 85, 0.35);
+}
+.profile-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Name + role */
+.aurora-name {
+  font-size: 2.3rem;
+  color: #FFDEDE;
+  font-weight: 700;
+}
+.aurora-role {
+  font-size: 1.25rem;
+  color: #FFDEDECC;
+}
+
+/* Short description */
+.aurora-tagline {
+  color: #FFDEDECC;
+  line-height: 1.55;
+}
+
+/* MIDDLE SECTION — scrollable */
+.aurora-middle {
+  margin-top: 2.2rem;
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+/* custom scrollbar */
+.aurora-middle::-webkit-scrollbar { width: 6px; }
+.aurora-middle::-webkit-scrollbar-track { background: transparent; }
+.aurora-middle::-webkit-scrollbar-thumb {
+  background: #1A1A1A;
+  border-radius: 4px;
+}
+.aurora-middle::-webkit-scrollbar-thumb:hover {
+  background: #2A2A2A;
+}
+
+/* nav items */
+.nav-dot-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  margin-bottom: 1.1rem;
+}
+
+.nav-dot-item .dot {
+  width: 8px;
+  height: 8px;
+  background: #FFDEDE33;
+  border-radius: 50%;
+  transition: 0.3s ease;
+}
+.nav-dot-item .nav-text {
+  font-family: monospace;
+  color: #FFDEDE99;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+/* Hover */
+.nav-dot-item:hover .dot {
+  background: #FF0B55;
+  box-shadow: 0 0 10px #FF0B55aa;
+}
+.nav-dot-item:hover .nav-text {
+  color: #FFDEDE;
+  transform: translateX(4px);
+}
+
+/* Active */
+.nav-dot-item.active .dot {
+  width: 22px;
+  height: 8px;
+  background: #CF0F47;
+  border-radius: 999px;
+  box-shadow: 0 0 12px #FF0B55aa;
+}
+.nav-dot-item.active .nav-text {
+  color: #CF0F47;
+  transform: translateX(5px);
+  text-shadow: 0 0 8px #FF0B55aa;
+}
+
+/* BOTTOM SECTION — FIXED */
+.aurora-bottom {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1.3rem;
+}
+.aurora-bottom svg {
+  width: 22px;
+  height: 22px;
+  color: #FFDEDE;
+  transition: 0.25s;
+}
+.aurora-bottom svg:hover {
+  color: #FF0B55;
+  filter: drop-shadow(0 0 6px #FF0B55);
+}

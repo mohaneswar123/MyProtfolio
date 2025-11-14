@@ -1,0 +1,63 @@
+/* ================================
+   ABOUT SECTION — AURORA GLASS STYLE (MATCH SIDEBAR)
+   ================================ */
+
+.about-section {
+  width: 100%;
+  margin-bottom: 5rem;
+  padding-right: 1rem;
+}
+
+/* Glass card with SAME style as Sidebar */
+.about-card {
+  background: #000000;                /* same tint */
+  border: 1px solid rgba(255, 222, 222, 0.20);          /* same border */
+  border-radius: 1rem;
+  padding: 3rem;
+  backdrop-filter: blur(14px);
+  box-shadow: 
+    inset 0 0 22px rgba(255, 11, 85, 0.12),             /* inner glow like sidebar */
+    0 0 28px rgba(255, 11, 85, 0.18);                   /* outer glow */
+
+  transition: 
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* Hover - EXACT sidebar glow behavior */
+.about-card:hover {
+  border-color: #FF0B55;
+  box-shadow:
+    inset 0 0 24px rgba(255, 11, 85, 0.2),
+    0 0 46px rgba(255, 11, 85, 0.45);
+  transform: translateY(-3px);
+}
+
+/* ===== TEXT STYLES (Same colors as Sidebar) ===== */
+
+/* Title — matches aurora-name (#FFDEDE) */
+.about-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #FFDEDE;
+  margin-bottom: 2rem;
+  letter-spacing: -0.5px;
+}
+
+/* Body text — #FFDEDECC (same as aurora-tagline) */
+.about-text {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #FFDEDECC;
+  display: grid;
+  gap: 1.3rem;
+  max-width: 650px;
+}
+
+/* Highlight — #CF0F47 (same as nav active) */
+.highlight {
+  color: #CF0F47;
+  font-weight: 600;
+  text-shadow: 0 0 8px rgba(207, 15, 71, 0.35);
+}
