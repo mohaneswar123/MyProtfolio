@@ -42,7 +42,7 @@ export const projects = [
       'Integrated a personalized Learning Path feature and completely rebuilt the company’s frontend for a modern, responsive, and user-friendly experience.',
     tech: ['React', 'SQL', 'Spring Boot', 'Tailwind', 'REST APIs'],
     repo: '',
-    external: 'https://solvency.in/',
+    external: 'http://solvency.in/',
     image: learningImg,
   },
 ];

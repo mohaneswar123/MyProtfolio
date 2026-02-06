@@ -54,7 +54,20 @@ src/
 - Keyboard-friendly form + focus styles via Tailwind
 
 ## 📧 Contact Form
-Client-side validation only. Integrate an API or service (e.g., Formspree) for real submissions.
+Client-side validation with optional real submissions.
+
+### Google Sheets Integration
+See the setup guide: [docs/GoogleSheetsIntegration.md](docs/GoogleSheetsIntegration.md)
+
+#### Quick Setup (Apps Script)
+- Copy `.env.example` to `.env` and set `VITE_CONTACT_ENDPOINT` to your Apps Script Web app URL.
+- In Netlify → Environment variables, add the same `VITE_CONTACT_ENDPOINT` for production.
+- Run locally:
+```bash
+npm install
+npm run dev
+```
+The form will submit to your Apps Script and append rows in your sheet.
 
 ## 📄 License
 Layout concept inspired by Brittany Chiang. Code released under MIT.
